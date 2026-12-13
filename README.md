@@ -39,6 +39,7 @@
 | [Apprentissage Photoshop](https://github.com/ModesteTech/J-apprends-PhotoShop-.git)| Apprentissage de Montage photo avec Photoshop|
 | [Miniconnect](https://github.com/ModesteTech/Learn-Flask-Miniconnect.git) | Apprentissage de Flask à travers Miniconnect|
 | [AppFinance](https://github.com/ModesteTech/AppFinance.git) | Implémentation d'une application de gestion efficace des dépenses|
+| [MiniProjet-FastAPI](https://github.com/ModesteTech/Mini-Projet-de-Commande-avec-FastAPI.git) | Mise en place d'une API pour des commandes dans une Entreprise|
 ---
 
 ## 📊 Statistiques / Stats
