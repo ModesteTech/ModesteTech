@@ -41,6 +41,7 @@
 | [AppFinance](https://github.com/ModesteTech/AppFinance.git) | Implémentation d'une application de gestion efficace des dépenses|
 | [MiniProjet-FastAPI](https://github.com/ModesteTech/Mini-Projet-de-Commande-avec-FastAPI.git) | Mise en place d'une API pour des commandes dans une Entreprise|
 | [Gestion_Bibliotheque](https://github.com/ModesteTech/Gestion-d-une-Bibliotheque.git) | Mise sur pied d'un mode gestion d'une bibliotheque d'ecole afin de developper des competences dans la programmation en JAVA|
+| [Application_Flask](https://github.com/ModesteTech/Learn-Flask-Miniconnect.git) | Apprendre les bases de Flask dans la conception et la realisation d'une application de gestion de conctacts et de messagerie|
 ---
 
 ## 📊 Statistiques / Stats
